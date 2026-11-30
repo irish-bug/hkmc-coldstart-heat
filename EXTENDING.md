@@ -168,7 +168,7 @@ ground truth when confirming which binder method maps to which function.
 
 ---
 
-## Verified reference (firmware 260507)
+## Verified reference (firmware 260507; same codes confirmed on Kia EV6 260903)
 
 | Function | Call | Values |
 |----------|------|--------|

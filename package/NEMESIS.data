@@ -5,7 +5,7 @@ name=Cold-start Heat
 type=application,service
 package-version=1.5.0
 short-desc="Auto heated wheel + seats on cold start"
-os="*.260507"
+os="*.260507,*.260903"
 models=any
 postinstall=scripts/post.sh
 

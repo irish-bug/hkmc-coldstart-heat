@@ -26,6 +26,7 @@ No more reaching for the seat and wheel buttons on a frosty morning. Start the c
 
 - **Head unit:** Android-based **Gen5W** (`S5W_M`) with [NEMESIS](https://github.com/xwtk/hmg_nemesis) installed.
 - **Confirmed on:** Hyundai Ioniq, US firmware `NEEV.USA.0000.V015.012.260507`.
+  Also confirmed: 2023 Kia EV6 (US, `CVAE.S5BM`), firmware `CVEV.USA.0000.V016.010.260903` — seat heat Off/Low/Med/High on both front seats (`usm 213/214`, readback `bcm 21/23`) and steering wheel on/off (`vr 16 i32 1/0`), with the same transaction codes as 260507.
 - **Elsewhere:** other Gen5W HKMC vehicles may work, but the service transaction codes and the seat-level enum were verified on the firmware above. On a different model/firmware the codes *should* be the same (they come from the shared `automotive` framework), but **verify while parked** before relying on it. If your vehicle has no heated seats, just leave the seat options Off.
 
 ## Requirements
